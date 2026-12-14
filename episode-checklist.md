@@ -1,0 +1,11 @@
+# Episode release checklist
+- [ ] Guest releases, music/footage rights and brief confirmed
+- [ ] Raw files backed up; tracks aligned
+- [ ] Narrative edit and client notes approved
+- [ ] Dialogue cleanup, music balance, mix and loudness checked
+- [ ] Audio/video synchronization and captions verified
+- [ ] Encoded playback, channel count and duration verified
+- [ ] Titles, thumbnails, show notes and links approved
+- [ ] Short clips preserve context; aspect ratios and captions checked
+- [ ] Publish authorization documented
+- [ ] Archive source, project, delivery master and QC record
